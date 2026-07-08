@@ -1,0 +1,6 @@
+# Ignore uploaded lab assets
+vulnerabilities/upload/uploads/*
+!vulnerabilities/upload/uploads/.gitkeep
+# Ignore OS generated files
+.DS_Store
+Thumbs.db
